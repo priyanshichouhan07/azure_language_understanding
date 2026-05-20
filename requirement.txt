@@ -1,0 +1,4 @@
+azure-ai-language-conversations
+azure-core
+pandas
+googlecolab
